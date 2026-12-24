@@ -1,0 +1,6 @@
+{
+  "name": "SYNTHEX AI",
+  "description": "Luxury AI personal color and undertone analysis for UK and European wardrobes.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
